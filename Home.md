@@ -48,3 +48,84 @@
     | **Funktsionaalsuse valmimise järjekord** | Funktsioonid arenevad samm-sammult, testimine on pidev | Kõik funktsioonid arendatakse enne testimist |
 
 ---
+
+
+# Agile Model
+
+## Definition in Your Own Words
+
+The Agile approach is a flexible and collaborative software development methodology that focuses on **iterative development**, **frequent feedback**, and **quick adaptation to change**. The main goal is to deliver working software faster while improving quality and customer satisfaction.
+
+---
+
+## Key Features
+
+- **Iterative Development**  
+  Agile projects progress in short cycles called *sprints*, allowing for constant improvement and quick response to changes.
+
+- **Customer Involvement**  
+  Clients or end-users are actively involved throughout the development process to ensure the product meets real needs.
+
+- **Working Software as Priority**  
+  Each sprint ends with a working version of the product, not just documentation or design.
+
+- **Openness to Change**  
+  Agile teams are flexible and ready to shift priorities based on feedback or changing requirements.
+
+- **Team Collaboration**  
+  Continuous communication and teamwork are crucial for successful project delivery.
+
+---
+
+## Example of an Iteration
+
+**Scenario**: A team is building a web application.
+
+- **Sprint 1**: Focus on creating the user interface and connecting to the backend API.
+- **Sprint 2**: Add features like user authentication and data input forms.
+- After each sprint, a working version is delivered for user testing and feedback.
+
+---
+
+## Diagram
+
+![{111E5F70-465E-4879-B81F-5892C0F67303}](https://github.com/user-attachments/assets/22f31ff4-7164-43e5-8776-b278e47e1a13)
+
+---
+
+## Advantages
+
+- **Flexibility**  
+  Teams can quickly respond to changes in requirements or problems that arise.
+
+- **Faster Time to Market**  
+  Short development cycles allow teams to release working software early and often.
+
+- **Customer Satisfaction**  
+  Continuous involvement and feedback from the client help ensure the end product meets expectations.
+
+---
+
+## Disadvantages
+
+- **Poor Planning Risks**  
+  Without proper planning, each sprint may lack clear focus or alignment with overall goals.
+
+- **Resource and Schedule Changes**  
+  Changing requirements can impact timelines and resource allocation.
+
+- **Complexity in Large Projects**  
+  Managing very large or complex projects can be challenging due to constant shifting in direction.
+
+---
+
+## Agile vs. Waterfall Comparison
+
+| **Criteria**                 | **Agile**                                   | **Waterfall**                                 |
+|-----------------------------|---------------------------------------------|------------------------------------------------|
+| **Approach**                | Iterative and flexible                      | Sequential and linear                          |
+| **Feedback Frequency**      | Continuous (after every sprint)             | Rare (usually after final product delivery)    |
+| **Project Suitability**     | Small to medium, where flexibility is needed| Large projects with fixed, well-defined scope  |
+| **Risk Management**         | Lower risk due to constant testing          | Risks emerge later due to late testing         |
+| **Function Delivery**       | Incremental; testing throughout             | All functions delivered at the end, then tested|
+
